@@ -1,0 +1,24 @@
+/* ==========================================================================
+   Midnight Purple Design Token Architecture
+   ========================================================================== */
+
+:root {
+  --bg-page: #080710;
+  --bg-surface: #110f1d;
+  --bg-surface-glass: rgba(17, 15, 29, 0.8);
+  --bg-raised: #181429;
+
+  --border-subtle: #231f36;
+  --border-hover: rgba(139, 32, 249, 0.5);
+
+  --accent-primary: #8b20f9;
+  --accent-secondary: #a855f7;
+  --accent-tint: rgba(139, 32, 249, 0.14);
+  --accent-glow: rgba(139, 32, 249, 0.35);
+
+  --text-primary: #f4f4f5;
+  --text-muted: #a1a1aa;
+  --status-open: #22c55e;
+
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+}

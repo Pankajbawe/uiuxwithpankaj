@@ -1,0 +1,11 @@
+# Dependencies & build output
+node_modules
+dist
+dist-ssr
+
+# Logs & local files
+*.log
+*.local
+.DS_Store
+Thumbs.db
+tsconfig.tsbuildinfo
